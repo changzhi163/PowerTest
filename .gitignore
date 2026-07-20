@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.spec
+_build_info.py
+dc_source_config.json
+curves/
+logs/
+*.tmp
+.idea/
+.venv/
+venv/

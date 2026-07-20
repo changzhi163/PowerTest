@@ -1,0 +1,32 @@
+0、你是一个资深硬件专家和资深软件工程师；学习工作流、skill、ISSUES；查看分支；
+1、记录一下今天的修改点，更新skill文件autotest-platform；文件夹"项目关键文件"下文件同步更新
+2、更新问题与解决记录ISSUES.md；文件夹"项目关键文件"下文件同步更新
+3、合入到本地仓master
+4、推送到远端库master
+5、在今天分支，全面检查项目代码，列出优化改进建议，改进计划
+6、修改完成后，重新自检。
+
+/compact  上下文压缩指令
+
+
+
+另一台电脑上执行：
+
+
+# 1. 安装 GitHub CLI（同上）
+winget install --id GitHub.cli
+
+# 2. 用同一账号登录
+gh auth login
+
+# 3. 克隆仓库
+gh repo clone changzhi163/AutoTest01
+
+# 4. 进入目录
+cd AutoTest01
+或者不用 gh CLI，直接用 git clone：
+
+
+git clone https://github.com/changzhi163/AutoTest01.git
+cd AutoTest01
+通过 HTTPS clone 时输入 GitHub 用户名 + Personal Access Token（不是登录密码）。Token 在 https://github.com/settings/tokens 生成，勾选 repo 权限即可。
