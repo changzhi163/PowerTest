@@ -10,6 +10,8 @@ import json
 import os
 import threading
 from dataclasses import dataclass, field, fields
+
+from app_paths import get_data_dir
 from typing import Any, Optional
 
 
@@ -170,8 +172,7 @@ class ConfigManager:
 
     def __init__(self, filepath: str = None):
         if filepath is None:
-            filepath = os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                                    'dc_source_config.json')
+            filepath = os.path.join(get_data_dir(), 'dc_source_config.json')
         self._filepath = filepath
         self._lock = threading.RLock()
         self.config = AppConfig()
