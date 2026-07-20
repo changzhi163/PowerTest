@@ -90,8 +90,17 @@ def build():
                            capture_output=True)
             try:
                 os.remove(old_exe)
+                print("Old EXE removed after taskkill")
             except Exception:
-                pass
+                # taskkill 失败则重命名旧文件
+                import time as _time
+                ts = _time.strftime("%Y%m%d_%H%M%S")
+                renamed = os.path.join("dist", f"{APP_NAME}_{ts}.exe")
+                try:
+                    os.rename(old_exe, renamed)
+                    print(f"Old EXE renamed to: {renamed}")
+                except Exception:
+                    print("Warning: Could not remove or rename old EXE")
 
     args = get_pyinstaller_args()
     print(f"\nCommand: {' '.join(args)}")
