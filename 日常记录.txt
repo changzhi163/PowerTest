@@ -10,23 +10,3 @@
 
 
 
-另一台电脑上执行：
-
-
-# 1. 安装 GitHub CLI（同上）
-winget install --id GitHub.cli
-
-# 2. 用同一账号登录
-gh auth login
-
-# 3. 克隆仓库
-gh repo clone changzhi163/AutoTest01
-
-# 4. 进入目录
-cd AutoTest01
-或者不用 gh CLI，直接用 git clone：
-
-
-git clone https://github.com/changzhi163/AutoTest01.git
-cd AutoTest01
-通过 HTTPS clone 时输入 GitHub 用户名 + Personal Access Token（不是登录密码）。Token 在 https://github.com/settings/tokens 生成，勾选 repo 权限即可。
